@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ElevatorSimulationClient/ElevatorSimulationClient.vcxproj" Id="8f59c1c4-3224-4fc2-af77-17ff991d0ead" />
+</Solution>
